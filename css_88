@@ -1,12 +1,18 @@
-name = input("Как тебя зовут? ")
-print("Привет, " + name + "!")
-print("Добро пожаловать в программирование!")
- 
+# total = float(input("Сумма по чеку: "))
+# people = int(input("Сколько человек: "))
+# tip_percent = float(input("Чаевые, %: "))
+
+# grand_total = total * (1 + tip_percent / 100)
+# per_person = grand_total / people
+
+# print(f"Итого: {grand_total:.2f}")
+# print(f"С каждого: {per_person:.2f}")
 
 
 
 
-rdtfyuhijokploviuubiwopd[]fb,lvc
+
+
 
 
 
